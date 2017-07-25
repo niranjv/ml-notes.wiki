@@ -26,3 +26,4 @@ where E is over all possible values for X
 * Given `K > 0` and instance `x_0`, identify `K` points in training data closest to `x_0`
 * Calculate conditional probability `P(Y = j | X = x_0)` for each class as number of points in K that fall in class `j`.
 * Then apply Bayes classifier and assign instance `x_0` to class with largest conditional probability
+* Choice of `K` has large impact on nature of classifier obtained. Small `K` => high variance, low bias; large `K` => low variance, high bias
