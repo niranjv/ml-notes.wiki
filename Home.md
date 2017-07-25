@@ -15,5 +15,8 @@ is maximum
 
 where E is over all possible values for X
 
+* Cannot use Bayes classifier in practice because we don't know `P(Y|X)`
+* So estimate P(Y|X) and classify instance with highest `estimated P(Y|X)`, e.g., `KNN`
+
 **Ref:**
 * ISLR, Section 2.2 (Bayes classifier)
