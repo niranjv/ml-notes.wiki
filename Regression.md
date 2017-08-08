@@ -1,14 +1,14 @@
 # Contents
-* [Linear Regression](#linear-regression)
-* Logistic Regression
-* LARS
-* Principal Components Regression
-* Bayesian Regression
-* MARS
-* LOESS
-* Isotonic Regression
-* Stochastic Gradient Descent
-
+* **Topics**
+  * [Linear Regression](#linear-regression)
+  * Logistic Regression
+  * LARS
+  * Principal Components Regression
+  * Bayesian Regression
+  * MARS
+  * LOESS
+  * Isotonic Regression
+  * Stochastic Gradient Descent
 * [References](#references)
 
 ## Linear Regression
