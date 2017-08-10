@@ -64,11 +64,12 @@
 ### Ref
 * ISLR, Chapter 3
 
----
-
 ## Logistic regression
 ## Least Angle Regression (LARS)
-## Principal Component Regression (if features are correlated, run PCA first and then regress on a few PCs)
+## Principal Component Regression 
+
+* If features are correlated, run PCA first and then regress on a few PCs
+
 ## Bayesian Regression
 ## MARS
 ## LOESS
