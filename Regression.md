@@ -64,12 +64,14 @@
 ### Ref
 * ISLR, Chapter 3
 
-* Logistic regression
-* Least Angle Regression (LARS)
-* Principal Component Regression (if features are correlated, run PCA first and then regress on a few PCs)
-* Bayesian Regression
-* MARS
-* LOESS
+---
+
+## Logistic regression
+## Least Angle Regression (LARS)
+## Principal Component Regression (if features are correlated, run PCA first and then regress on a few PCs)
+## Bayesian Regression
+## MARS
+## LOESS
 
 ## Isotonic Regression
 * Focus here is only on 1-d linear ordered isotonic regression, not general isotonic regression
@@ -110,7 +112,7 @@
 * Kaggle: [Give Me Some Credit contest](https://www.kaggle.com/c/GiveMeSomeCredit)
 * Platt Scaling - Calibration of probabilistics classifier using sigmoid functions). Better than isotonic regression for `n` < 5,000. Slower than isotonic regression for all `n`.
 
-* Stochastic Gradient Descent
+## Stochastic Gradient Descent
 
 Notes:
 * Ridge regression and LASSO are forms of penalized estimation. They introduce bias into estimation of model parameters to reduce variance of estimate. They have lower MSE than OLS when multi-collinearity is present. These methods are used mainly for prediction and not for inference since it is difficult to account for bias
