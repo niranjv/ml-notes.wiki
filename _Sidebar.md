@@ -1,6 +1,6 @@
 [[Home]]
 
-**[[Regression]]**
+**Regression**
 * [Linear Regression](https://github.com/niranjv/ml-notes/wiki/Regression#linear-regression)
 * Logistic Regression
 * Isotonic Regression
@@ -19,13 +19,13 @@
   * Splines
   * Generalized Additive Models (GAMS)
 
-**[[Classification]]**
+**Classification**
 * [Bayes error rate](https://github.com/niranjv/ml-notes/wiki/Classification#bayes-error-rate)
 * [k-NN](https://github.com/niranjv/ml-notes/wiki/Classification#k-nearest-neighbors)
 * LDA / QDA
 * Support Vector Machines
 
-**[[Tree-based Methods]]**
+**Tree-based Methods**
 * [Decision Trees](https://github.com/niranjv/ml-notes/wiki/Tree-based-Methods#decision-trees)
 * [Bagging](https://github.com/niranjv/ml-notes/wiki/Tree-based-Methods#bagging)
 * [Random Forests](https://github.com/niranjv/ml-notes/wiki/Tree-based-Methods#random-forests)
