@@ -43,9 +43,7 @@
  * ICA
  * FA
 
-**Density Estimation**
- * ?
-
-Frequent Pattern Mining  
-Recommender Systems  
-NLP  
+**Density Estimation**  
+**Frequent Pattern Mining**  
+**Recommender Systems**  
+**NLP**  
