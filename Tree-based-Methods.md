@@ -9,6 +9,7 @@
 * Tree structure is not robust and different training data can result in very different trees (i.e., high variance)
 
 ---
+## Decision Trees
 
 * Used for both regression & classification
 * Segment covariate space into numerous simple regions; Predict response (class) for a new data point by taking average (majority) value of training data points for the region to which the new data point belongs.
