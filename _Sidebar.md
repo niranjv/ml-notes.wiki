@@ -7,23 +7,44 @@
 * MARS
 * LOESS
 * Principal Components Regression
+* Partial Least Squares Regression
+* Ridge Regression
+* LASSO
 * Bayesian Regression
 * Isotonic Regression
 * Stochastic Gradient Descent
+* Polynomial Regression
+* Splines
+* Generalized Additive Models (GAMS)
 
 **[[Classification]]**
 * [Bayes error rate](https://github.com/niranjv/ml-notes/wiki/Classification#bayes-error-rate)
-* [k-Nearest Neighbors](https://github.com/niranjv/ml-notes/wiki/Classification#k-nearest-neighbors)
+* [k-NN](https://github.com/niranjv/ml-notes/wiki/Classification#k-nearest-neighbors)
+* LDA / QDA
+* Support Vector Machines
 
-**[[Tree-based methods]]**
+**Resampling Methods
+ * Cross-validatio
+ * Bootstrap
+
+**[[Tree-based Methods]]**
 * [Decision Trees](https://github.com/niranjv/ml-notes/wiki/Tree-based-Methods#decision-trees)
 * [Bagging](https://github.com/niranjv/ml-notes/wiki/Tree-based-Methods#bagging)
 * [Random Forests](https://github.com/niranjv/ml-notes/wiki/Tree-based-Methods#random-forests)
 * [Boosting](https://github.com/niranjv/ml-notes/wiki/Tree-based-Methods#boosting)
 
-Clustering  
-Dimensionality Reduction  
-Density Estimation  
+**Clustering**
+ * k-Means Clustering
+ * Hierarchical Clustering
+
+**Dimensionality Reduction** 
+ * PCA
+ * SVD
+ * ICA
+ * FA
+
+**Density Estimation**
+ * ?
 
 Frequent Pattern Mining  
 Recommender Systems  
