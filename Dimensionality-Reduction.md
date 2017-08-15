@@ -33,16 +33,17 @@
 # Principal Components Analysis
 
 * PCA finds a low-dim representation of a dataset that contains as much of the variance of the dataset as possible
-* It is an orthogonal linear transformation that converts a set of possibly correlated features to a smaller set of linearly uncorrelated variables (*Principal Components*), all orthogonal to each other
-* It re-expresses the dataset in the most meaningful basis that will filter out noise and reveal hidden structure (**linear** combination of original basis => change of basis to a new basis). PCs form the orthogonal basis set of the features
+* It is an orthogonal linear transformation that converts a set of possibly correlated features to a smaller set of linearly uncorrelated variables (*Principal Components*), all orthogonal to each other. Uncorrelated => orthogonal because `Cov[XY]` is the dot product of `X` and `Y` => `|X||Y|cos(theta) = 0` => `theta = 90` => random variable vectors are perpendicular.
+* It re-expresses the dataset in the most meaningful basis that will filter out noise and reveal hidden structure (**linear** combination of original basis => change of basis to a new basis). PCs form the orthogonal basis set of the features.
 * PC directions are the directions in which the data is most variable
 * Focus of PCA is on variance of features (common & unique) and seeks to reproduce total variance of features; PCs best capture the variance of the features
 * Does not involve response, if available
 
-* Features are always mean-centered before PCA is performed (column-means of design matrix = 0) since we are only interested in variance
+* Features are always mean-centered before PCA is performed (i.e., column-means of design matrix = 0) since we are only interested in variance
 * Better to normalize all features to mean=0, stdev=1 to prevent scaling from affecting PCA
-* Sum of square of (PCA loadings/weights) for each component = 1 (to prevent arbitrarily large values)
+* Sum of square of (PCA loadings/weights) for each component = 1 (to prevent arbitrarily large values of loadings leading to arbitrarily large variance)
 * Each component has an `1 x p` loading vector (direction of component; has highest variance of dataset) and an `1 x n` score vector (projections along this direction)
+* PCs are the lines in `p-dim` space closest to the data (where close = mean sq euclidean distance). The first M PCs and scores provide the best M-dim approximation to the `i^th` sample. When M = p, approximation is exact.
 * The linear transformation is `PX = Y` where row vectors of P are PCs of X
 * Row vectors of `P` are the eigen vectors of `XX'/n` => this diagonalizes covariance matrix of new variables
 * PCA's focus is on diagonal terms of correlation matrix
@@ -52,8 +53,6 @@
 * 1st PC accounts for as much variance as possible
 * 2nd PC accounts for as much of the remaining variation as possible (subject to being orthogonal to the 1st component) and so on
 * Number of PCs <= min(samples - 1, # features)
-* PCs are the lines in `p-dim` space closest to the data (where close = mean sq euclidean distance). The first M PCs and scores provide the best M-dim approximation to the `i^th` sample. When M = p, approximation is exact.
-
 
 * Kernel PCA is used to do non-linear dimensionality reduction
 * Multiple correspondence analysis is an equivalent of PCA for categorical data
