@@ -52,9 +52,9 @@
 
 **Dimensionality Reduction** 
 * [PCA](https://github.com/niranjv/ml-notes/wiki/Dimensionality-Reduction#principal-components-analysis)
-* SVD
+* [SVD](https://github.com/niranjv/ml-notes/wiki/Dimensionality-Reduction#singular-value-decomposition)
 * ICA
-* FA
+* [Factor Analysis](https://github.com/niranjv/ml-notes/wiki/Dimensionality-Reduction#factor-analysis)
 
 **Density Estimation**  
 **Frequent Pattern Mining**  
