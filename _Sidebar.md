@@ -40,9 +40,15 @@
 * Bootstrap
 
 **Clustering**
-* k-Means
-* Gaussian Mixtures
-* Hierarchical Clustering
+* [K-Means](https://github.com/niranjv/ml-notes/wiki/Clustering#k-means)
+* [Gaussian Mixture Models](https://github.com/niranjv/ml-notes/wiki/Clustering#gaussian-mixture-models)
+* [Hierarchical Clustering](https://github.com/niranjv/ml-notes/wiki/Clustering#hierarchical-clustering)
+* [Affinity Propagation](https://github.com/niranjv/ml-notes/wiki/Clustering#affinity-propagation)
+* [Mean Shift](https://github.com/niranjv/ml-notes/wiki/Clustering#mean-shift)
+* [Spectral Clustering](https://github.com/niranjv/ml-notes/wiki/Clustering#spectral-clustering)
+* [DBSCAN](https://github.com/niranjv/ml-notes/wiki/Clustering#dbscan)
+* [Birch](https://github.com/niranjv/ml-notes/wiki/Clustering#birch)
+* [Power Iteration Clustering](https://github.com/niranjv/ml-notes/wiki/Clustering#power-iteration-clustering)
 
 **Dimensionality Reduction** 
 * [PCA](https://github.com/niranjv/ml-notes/wiki/Dimensionality-Reduction#principal-components-analysis)
