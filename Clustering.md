@@ -3,7 +3,7 @@
 * **Methods**
   * [K-Means](#k-means)
   * [Gaussian Mixture Models](#gaussian-mixture-models)
-  * [Hierarchical Clustering](#hierarhical-clustering)
+  * [Hierarchical Clustering](#hierarchical-clustering)
   * [Affinity Propagation](#affinity-propagation)
   * [Mean Shift](#mean-shift)
   * [Spectral Clustering](#spectral-clustering)
