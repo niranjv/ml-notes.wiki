@@ -30,6 +30,7 @@
 * Disadvantages:
  * Response variable is not always considered in feature extraction/dimensionality reduction
 
+
 # Principal Components Analysis
 
 * PCA finds a low-dim representation of a dataset that contains as much of the variance of the dataset as possible
@@ -37,17 +38,18 @@
 * It re-expresses the dataset in the most meaningful basis that will filter out noise and reveal hidden structure (**linear** combination of original basis => change of basis to a new basis). PCs form the orthogonal basis set of the features.
 * PC directions are the directions in which the data is most variable
 * Focus of PCA is on variance of features (common & unique) and seeks to reproduce total variance of features; PCs best capture the variance of the features
+* PCs can be used to re-construct most of the variance of the original data
 * Does not involve response, if available
 
 * Features are always mean-centered before PCA is performed (i.e., column-means of design matrix = 0) since we are only interested in variance
 * Better to normalize all features to mean=0, stdev=1 to prevent scaling from affecting PCA
 * Sum of square of (PCA loadings/weights) for each component = 1 (to prevent arbitrarily large values of loadings leading to arbitrarily large variance)
 * Each component has an `1 x p` loading vector (direction of component; has highest variance of dataset) and an `1 x n` score vector (projections along this direction)
+* If original data is projected along in direction of loading vector, then the projected values for the data are the corresponding scores.
 * PCs are the lines in `p-dim` space closest to the data (where close = mean sq euclidean distance). The first M PCs and scores provide the best M-dim approximation to the `i^th` sample. When M = p, approximation is exact.
 * The linear transformation is `PX = Y` where row vectors of P are PCs of X
 * Row vectors of `P` are the eigen vectors of `XX'/n` => this diagonalizes covariance matrix of new variables
 * PCA's focus is on diagonal terms of correlation matrix
-* PCs can be used to re-construct most of the variance of the original data
 
 * Importance of a component is measured by the amount of variation of the component
 * 1st PC accounts for as much variance as possible
