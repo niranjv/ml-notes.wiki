@@ -1,6 +1,6 @@
 # Contents
 
-**Regression**
+**[[Regression]]**
 * **Linear Methods**
   * [Linear Regression](https://github.com/niranjv/ml-notes/wiki/Regression#linear-regression)
   * Logistic Regression
@@ -20,13 +20,13 @@
   * Generalized Additive Models (GAMS)
   * Isotonic Regression
 
-**Classification**
+**[[Classification]]**
 * [Bayes error rate](https://github.com/niranjv/ml-notes/wiki/Classification#bayes-error-rate)
 * [k-NN](https://github.com/niranjv/ml-notes/wiki/Classification#k-nearest-neighbors)
 * LDA / QDA
 * Support Vector Machines
 
-**Tree-based Methods**
+**[[Tree-based Methods]]**
 * [Decision Trees](https://github.com/niranjv/ml-notes/wiki/Tree-based-Methods#decision-trees)
 * [Bagging](https://github.com/niranjv/ml-notes/wiki/Tree-based-Methods#bagging)
 * [Random Forests](https://github.com/niranjv/ml-notes/wiki/Tree-based-Methods#random-forests)
@@ -40,7 +40,7 @@
 * Cross-validation
 * Bootstrap
 
-**Clustering**
+**[[Clustering]]**
 * [K-Means](https://github.com/niranjv/ml-notes/wiki/Clustering#k-means)
 * [Gaussian Mixture Models](https://github.com/niranjv/ml-notes/wiki/Clustering#gaussian-mixture-models)
 * [Hierarchical Clustering](https://github.com/niranjv/ml-notes/wiki/Clustering#hierarchical-clustering)
@@ -51,7 +51,7 @@
 * [Birch](https://github.com/niranjv/ml-notes/wiki/Clustering#birch)
 * [Power Iteration Clustering](https://github.com/niranjv/ml-notes/wiki/Clustering#power-iteration-clustering)
 
-**Dimensionality Reduction** 
+**[[Dimensionality Reduction]]** 
 * [PCA](https://github.com/niranjv/ml-notes/wiki/Dimensionality-Reduction#principal-components-analysis)
 * [SVD](https://github.com/niranjv/ml-notes/wiki/Dimensionality-Reduction#singular-value-decomposition)
 * ICA
