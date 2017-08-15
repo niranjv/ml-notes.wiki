@@ -9,7 +9,7 @@
 * Tree structure is not robust and different training data can result in very different trees (i.e., high variance)
 
 ---
-## Decision Trees
+# Decision Trees
 
 * Used for both regression & classification
 * Segment covariate space into numerous simple regions; Predict response (class) for a new data point by taking average (majority) value of training data points for the region to which the new data point belongs.
@@ -30,7 +30,7 @@
 * So use `Gini` index or `cross-entropy` (measures of node purity since they will be low when a node contains mostly data from 1 class)
 * `classification error rate` is best for prediction but all 3 are good for pruning.
 
-## Bagging
+# Bagging
 * Decision trees have low bias but `high variance`, i.e., tree structure is very sensitive to training data
 * `Bootstrap aggregation` or `bagging` is a method to reduce variance of a statistical learning method
 * To reduce variance / increase predictive accuracy of a method, take many training sets, build a predictive model for each set and average their predictions
@@ -39,7 +39,7 @@
 * With bagging, individual trees based on bootstrap samples are not pruned so they have low bias and high variance
 * The number of trees/bootstrapped samples used is arbitrary and does not lead to overfitting
 
-### Out-of-Bag Error 
+## Out-of-Bag Error 
 * Alternate method to cross-validation / using validation set to estimate test error 
 * On average, each bagged tree uses 2/3rd of training set data. Remaining 1/3rd are `out-of-bag` (OOB) data.
 * For $i^th$ data point, predict response using only the trees in which this point was not included (OOB). This is OOB response for the point
@@ -48,14 +48,14 @@
 * With sufficiently large number of trees, OOB is equivalent to leave-one-out cross-validation error
 * Using OOB estimate of test error is very useful for large datasets where cross-validation is not practical
 
-### Variable Importance
+## Variable Importance
 * Disadvantages of bagging - interpretability suffers. 
 * Cannot represent results of bagging in tree form and difficult to determine which covariates are important.
 * Can estimate variable importance using `RSS` & `Gini index`. 
 * Track average decrease in RSS/Gini index due to splits on a variable over all bagged trees. Large decrease => important variable
 
 
-## Random Forests
+# Random Forests
 * Covariates that are strongly associated with the response will dominate tree growth (i.e., will always be picked first for splits), resulting in bagged trees with similar structure
 * These trees will have correlated predictions and averaging over these will not reduce variance as much as averaging over uncorrelated trees
 * So variance of prediction from these bagged trees will not be much better than that from a single tree
@@ -68,7 +68,7 @@
 * With dominant covariates, average of decorrelated trees is less variable than that from bagging
 * Similar to bagging, using large number of trees will not result in overfitting
 
-## Boosting
+# Boosting
 * Another approach to improving predictions for statistical learning methods for regression & classification
 * Instead, boosting grows trees `sequentially`, using info from previous grown trees
 * Boosting does not use bootstrap samples; each tree is fit on a modified version of the original data
@@ -82,3 +82,9 @@
   * $\lambda$ - shrinkage parameter that controls the learning rate. Usually set to 0.01 or 0.001
   * `d` - number of splits in the tree; controls `interaction depth` & complexity of final model. `d = 1` => tree is a stump => final model is an additive model since each term/tree involves only a single covariate. A tree with `d` splits can involve at most `d` covariates.
 * Because each tree depends on previous trees, smaller trees are usually sufficient and this leads to better interpretability (e.g., using stumps => additive model)
+
+# References
+* [Wiki](https://github.com/niranjv/ml-notes/wiki/Tree-based-Methods)
+* [Sift Science: Large Scale Decision Forests: Lessons Learned](https://engineering.siftscience.com/large-scale-decision-forests-lessons-learned/)
+* [PLANET: Massively Parallel Learning of Tree Ensembles with MapReduce](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36296.pdf)
+* [Extremely Randomized Trees](https://link.springer.com/article/10.1007%2Fs10994-006-6226-1)
