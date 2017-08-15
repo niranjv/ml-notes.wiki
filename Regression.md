@@ -1,15 +1,24 @@
 # Contents
-* **Topics**
+* **Linear Methods**
   * [Linear Regression](#linear-regression)
   * Logistic Regression
-  * LARS
-  * Principal Components Regression
-  * Bayesian Regression
-  * MARS
-  * LOESS
-  * Isotonic Regression
   * Stochastic Gradient Descent
+* **Shrinkage methods**
+  * Ridge Regression
+  * LASSO
+  * LARS
+* **Derived Input Methods**
+  * Principal Components Regression
+  * Partial Least Squares Regression
+* **Non-linear methods**
+  * MARS
+  * Polynomial Regression
+  * LOESS
+  * Splines
+  * Generalized Additive Models (GAMS)
+  * Isotonic Regression
 * [References](#references)
+
 
 ## Linear Regression
 
