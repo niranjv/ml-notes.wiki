@@ -91,9 +91,6 @@
 * R: `prcomp()`, `princomp()`, `psych.principal()`
 * Spark: `RowMatrix.computePrincipalComponents()` (for matrix with `n >> p` only) & `PCA` for vectors
  
-## Investigations
-* `ISLR, Fig 10.1`: Reproduce biplot for `USArrests` & explain
- 
 ## Ref
 * ISLR, Section 10.2 (PCA)
 
