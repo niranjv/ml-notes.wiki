@@ -1,23 +1,24 @@
 [[Home]]
 
 **Regression**
-* [Linear Regression](https://github.com/niranjv/ml-notes/wiki/Regression#linear-regression)
-* Logistic Regression
-* Isotonic Regression
-* Stochastic Gradient Descent
-* LOESS
-* Shrinkage methods
+* **Linear Methods**
+  * [Linear Regression](https://github.com/niranjv/ml-notes/wiki/Regression#linear-regression)
+  * Logistic Regression
+  * Stochastic Gradient Descent
+* **Shrinkage methods**
   * Ridge Regression
   * LASSO
   * LARS
-* Derived Input Methods
+* **Derived Input Methods**
   * Principal Components Regression
   * Partial Least Squares Regression
-* Non-linear methods
+* **Non-linear methods**
   * MARS
   * Polynomial Regression
+  * LOESS
   * Splines
   * Generalized Additive Models (GAMS)
+  * Isotonic Regression
 
 **Classification**
 * [Bayes error rate](https://github.com/niranjv/ml-notes/wiki/Classification#bayes-error-rate)
