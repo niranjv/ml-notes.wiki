@@ -40,6 +40,7 @@
 * Focus of PCA is on variance of features (common & unique) and seeks to reproduce total variance of features; PCs best capture the variance of the features
 * PCs can be used to re-construct most of the variance of the original data
 * Does not involve response, if available
+* PC are unique only up to sign flip (since direction & variance do not change with sign flip)
 
 * Features are always mean-centered before PCA is performed (i.e., column-means of design matrix = 0) since we are only interested in variance
 * Better to normalize all features to mean=0, stdev=1 to prevent scaling from affecting PCA
@@ -84,7 +85,7 @@
 ## Disadvantages
 * Only removes 2nd order dependencies (which is sufficient for data sets with Gaussian distribution); does not remove higher-order dependencies (in non-Gaussian data); need to use kernel PCA or ICA for this
 * Does not consider response while reducing dimension of features
-* Sensitive to relative scaling of original features
+* Sensitive to relative scaling of original features, so scale covariates to have `stdev = 1`
 
 ## Implementations
 * scikit-learn: Exact PCA, Incremental PCA, Kernel PCA, Sparse PCA, Mini Batch Sparse PCA
