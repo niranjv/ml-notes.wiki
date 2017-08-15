@@ -45,7 +45,7 @@
 * Hierarchical Clustering
 
 **Dimensionality Reduction** 
-* PCA
+* [PCA](https://github.com/niranjv/ml-notes/wiki/Dimensionality-Reduction#principal-components-analysis)
 * SVD
 * ICA
 * FA
