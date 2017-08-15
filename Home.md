@@ -1,9 +1,9 @@
 # Contents
 
 * [[Classification]]
-* Clustering
+* [[Clustering]]
 * Density Estimation
-* Dimensionality Reduction
+* [[Dimensionality Reduction]]
 * Frequent Pattern Mining
 * NLP
 * Recommender Systems
