@@ -1,24 +1,3 @@
-# Contents
-* **Linear Methods**
-  * [Linear Regression](#linear-regression)
-  * Logistic Regression
-  * Stochastic Gradient Descent
-* **Shrinkage methods**
-  * Ridge Regression
-  * LASSO
-  * LARS
-* **Derived Input Methods**
-  * Principal Components Regression
-  * Partial Least Squares Regression
-* **Non-linear methods**
-  * MARS
-  * Polynomial Regression
-  * LOESS
-  * Splines
-  * Generalized Additive Models (GAMS)
-  * Isotonic Regression
-* [References](#references)
-
 
 ## Linear Regression
 
@@ -43,7 +22,6 @@
 * Variance of error (`RSS`) is estimated as `residual standard error = sqrt( RSS/(n-2) )`
 * Std errors are used for hypothesis testing, typically between `H_0` (no relationship) vs. `H_1` (some relationship). Calculate t-statistic from std error and compare to t-distribution with `n-2` degrees of freedom to determine how far estimate is from 0. The resulting probability is called `p-value`, i.e., for a given model, assuming null hypothesis, it is the probability of getting a t-statistic value greater than or equal to the  computed t-statistic value due to chance. Reject null hypothesis if p-value < a threshold (typically 0.05).
 
-
 ### Assessing accuracy of model
 
 * If model is plausible (i.e., model coefficients have low p-values), quantify extent to which model fits data
@@ -53,7 +31,6 @@
  
  
  * In multiple linear regression, model coefficient of a covariate represents the average effect on response of increasing the covariate by one unit *while holding all other covariates fixed*
-
 
 ### Problems
 
@@ -72,62 +49,3 @@
 
 ### Ref
 * ISLR, Chapter 3
-
-## Logistic regression
-## Least Angle Regression (LARS)
-## Principal Component Regression 
-
-* If features are correlated, run PCA first and then regress on a few PCs
-
-## Bayesian Regression
-## MARS
-## LOESS
-
-## Isotonic Regression
-* Focus here is only on 1-d linear ordered isotonic regression, not general isotonic regression
-* Non-parametric regression method to fit a non-decreasing function to data
-* Similar to inexact smoothing splines except that monotonicity instead of smoothness is used to remove noise
-* Fit a free-from line to a set of data s.t. line is non-decreasing everywhere and minimizes MSE on data
-* No assumptions about target function (e.g., linearity like in a linear model)
-* Can we weighted or unweighted (all weights must be > 0); no contradictory constraints
-
-### Advantages
-* Non-parametrics
-* Fast
-* Simple
-
-### Disadvantages
-* Points at ends of intervals can be noisy
-* Works best when n > 10,000 (can smooth outcome to improve performance when `n` < 10,000)
-
-### Applications
- * For fitting non-parametric model to data that is expected to be ordered
- * Improve calibration of probabilistic classifier - correct probabilities output by classifiers like random forests, boosted trees, SVMs, etc. (but not neural networks which are well calibrated)
- * Calibration of recommendation models
- * Non-metric multi-dimensional scaling - isotonic regression is used to find distance as a function of item-item similarity 
- 
-### Algorithms
-* Linear ordered isotonic regression is solved using Pool Adjacent Violators Algorithm (PAVA)
-
-### Implementations
-* scikit-learn: `IsotonicRegression`
-* R: `isoreg`, `Iso` package, `isotone` package, `isoMDS`
-* Spark: ` IsotonicRegression`, ` IsotonicRegressionModel`
-
-### References
-* [Ad Click Prediction: a View from the Trenches](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/41159.pdf), KDD 2013
-* [Web-Scale Bayesian Click-Through Rate Prediction for Sponsored Search Advertising in Microsoft’s Bing Search Engine](https://www.microsoft.com/en-us/research/wp-content/uploads/2010/06/AdPredictor-ICML-2010-final.pdf), ICML 2010
-* [Predicting Good Probabilities With Supervised Learning](http://www.cs.cornell.edu/~alexn/papers/calibration.icml05.crc.rev3.pdf)
-* [Fastest Isotonic Regression Algorithms](http://web.eecs.umich.edu/~qstout/IsoRegAlg_1507.pdf)
-* Kaggle: [Give Me Some Credit contest](https://www.kaggle.com/c/GiveMeSomeCredit)
-* Platt Scaling - Calibration of probabilistics classifier using sigmoid functions). Better than isotonic regression for `n` < 5,000. Slower than isotonic regression for all `n`.
-
-## Stochastic Gradient Descent
-
-Notes:
-* Ridge regression and LASSO are forms of penalized estimation. They introduce bias into estimation of model parameters to reduce variance of estimate. They have lower MSE than OLS when multi-collinearity is present. These methods are used mainly for prediction and not for inference since it is difficult to account for bias
-
-## References
-* [scikit-learn Generalized Linear Models](http://scikit-learn.org/stable/modules/classes.html#module-sklearn.linear_model)
-* [Wikipedia - Linear Regression](https://en.wikipedia.org/wiki/Linear_regression)
-* Numerical Python, Robert Johansson, APress, 2015
