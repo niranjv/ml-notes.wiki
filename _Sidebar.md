@@ -2,8 +2,8 @@
 
 **Regression**
 * **Linear Methods**
-  * [Linear Regression](linear-regression.md)
-  * [Logistic Regression](logistic-regression.md)
+  * [[Linear Regression]]
+  * [[Logistic Regression]]
   * Stochastic Gradient Descent
 * **Shrinkage methods**
   * Ridge Regression
