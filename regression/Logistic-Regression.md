@@ -25,5 +25,5 @@ Model parameters must be estimated via iterative method, no closed form expressi
 * Wald statistic
 
 ## Ref
-* `ISLR, Chapter 4`
+* `ISLR, Section 4.3`
 * [Wikipedia](https://en.wikipedia.org/wiki/Logistic_regression)
