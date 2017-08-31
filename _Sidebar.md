@@ -1,6 +1,6 @@
 [[Home]]
 
-**Regression**
+**[[Regression]]**
 * **Linear Methods**
   * [[Linear Regression]]
   * [[Logistic Regression]]
@@ -20,10 +20,11 @@
   * Generalized Additive Models (GAMS)
   * Isotonic Regression
 
-**Classification**
-* [Bayes error rate](https://github.com/niranjv/ml-notes/wiki/Classification#bayes-error-rate)
-* [k-NN](https://github.com/niranjv/ml-notes/wiki/Classification#k-nearest-neighbors)
-* LDA / QDA
+**[[Classification]]**
+* [[Bayes error rate]]
+* [[k-Nearest-Neighbors]]
+* [[Linear Discriminant Analysis]]
+* QDA
 * Support Vector Machines
 
 **Tree-based Methods**
