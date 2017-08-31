@@ -1,9 +1,9 @@
 # Contents
 
-**[Regression](regression/Overview.md)**
+**[Regression](Regression.md)**
 * **Linear Methods**
-  * [Linear Regression](regression/linear-regression.md)
-  * [Logistic Regression](regression/logistic-regression.md)
+  * [Linear Regression](linear-regression.md)
+  * [Logistic Regression](logistic-regression.md)
   * Stochastic Gradient Descent
 * **Shrinkage methods**
   * Ridge Regression
