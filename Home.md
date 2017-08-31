@@ -1,9 +1,9 @@
 # Contents
 
-**[[Regression]]**
+**[Regression](regression/Overview.md)**
 * **Linear Methods**
-  * [Linear Regression](https://github.com/niranjv/ml-notes/wiki/Regression#linear-regression)
-  * Logistic Regression
+  * [Linear Regression](regression/linear-regression.md)
+  * [Logistic Regression](regression/logistic-regression.md)
   * Stochastic Gradient Descent
 * **Shrinkage methods**
   * Ridge Regression
