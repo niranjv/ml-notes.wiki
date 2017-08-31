@@ -1,6 +1,6 @@
 # Contents
 
-**[Regression](Regression.md)**
+**[[Regression]]**
 * **Linear Methods**
   * [Linear Regression](linear-regression.md)
   * [Logistic Regression](logistic-regression.md)
