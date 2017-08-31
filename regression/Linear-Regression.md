@@ -48,4 +48,4 @@
 * Generally, parametric methods will outperform non-parametric methods when there is a small number of data points per covariate. Parametric methods can be easier to interpret even when a large amount of data is available.
 
 ### Ref
-* ISLR, Chapter 3
+* `ISLR, Chapter 3`

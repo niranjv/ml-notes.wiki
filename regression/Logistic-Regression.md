@@ -24,6 +24,6 @@ Model parameters must be estimated via iterative method, no closed form expressi
 * Likelihood Ratio test
 * Wald statistic
 
-## Ref:
-* [ISLR, Chapter 4]
+## Ref
+* `ISLR, Chapter 4`
 * [Wikipedia](https://en.wikipedia.org/wiki/Logistic_regression)
