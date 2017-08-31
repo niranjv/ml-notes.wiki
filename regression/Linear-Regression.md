@@ -1,5 +1,5 @@
 
-## Linear Regression
+## Overview
 
 * **Is there a relationship between covariates & response?** - Fit a multiple linear regression model to the data and test `H_0`: model coefficients for all covariates are 0. Use F-statistic to reject `H_0`.
 * **How strong is the relationship?** - Use `RSE` & `R^2` as a measure of strength of relationship
