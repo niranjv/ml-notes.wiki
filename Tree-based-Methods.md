@@ -54,7 +54,6 @@
 * Can estimate variable importance using `RSS` & `Gini index`. 
 * Track average decrease in RSS/Gini index due to splits on a variable over all bagged trees. Large decrease => important variable
 
-
 # Random Forests
 * Covariates that are strongly associated with the response will dominate tree growth (i.e., will always be picked first for splits), resulting in bagged trees with similar structure
 * These trees will have correlated predictions and averaging over these will not reduce variance as much as averaging over uncorrelated trees
@@ -71,7 +70,6 @@
 * Number of trees in forest (`B`): 
 * Depth of trees (`d`) (i.e., min samples / leaf): Tune using CV
 * Number of features to use in each tree (`m`): Tune using CV. Small `m` will reduce variance of individual tree but increase bias. Also depends on number of noisy features vs. informative features; with more noisy features, small `m` will result in less likelihood of picking an informative feature during a split.
-* 
 
 # Boosting
 * Another approach to improving predictions for statistical learning methods for regression & classification
