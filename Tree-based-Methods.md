@@ -60,13 +60,18 @@
 * These trees will have correlated predictions and averaging over these will not reduce variance as much as averaging over uncorrelated trees
 * So variance of prediction from these bagged trees will not be much better than that from a single tree
 
-
 * `Random forests` fixes bagging by `decorrelating` trees
 * Build number of trees on bootstrapped training samples like in bagging but for each split in a tree, pick a covariate only from a random subset `m` of all `p` covariates to split on
 * Pick a different random subset `m` of `p` for each split of each tree. Typically `m = sqrt(p)` for regression & `m = p/3` for classification. `m = p` => bagging.
 * This method gives all covariates a chance to be used for a split since, on average, `1 - m/p` covariates will not have the dominant covariate
 * With dominant covariates, average of decorrelated trees is less variable than that from bagging
 * Similar to bagging, using large number of trees will not result in overfitting
+
+## Parameters
+* Number of trees in forest (`B`): 
+* Depth of trees (`d`) (i.e., min samples / leaf): Tune using CV
+* Number of features to use in each tree (`m`): Tune using CV. Small `m` will reduce variance of individual tree but increase bias. Also depends on number of noisy features vs. informative features; with more noisy features, small `m` will result in less likelihood of picking an informative feature during a split.
+* 
 
 # Boosting
 * Another approach to improving predictions for statistical learning methods for regression & classification
