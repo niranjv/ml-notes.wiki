@@ -87,7 +87,6 @@
 * Because each tree depends on previous trees, smaller trees are usually sufficient and this leads to better interpretability (e.g., using stumps => additive model)
 
 # References
-* [Wiki](https://github.com/niranjv/ml-notes/wiki/Tree-based-Methods)
 * [Sift Science: Large Scale Decision Forests: Lessons Learned](https://engineering.siftscience.com/large-scale-decision-forests-lessons-learned/)
 * [PLANET: Massively Parallel Learning of Tree Ensembles with MapReduce](http://static.googleusercontent.com/media/research.google.com/en//pubs/archive/36296.pdf)
 * [Extra Trees - Extremely Randomized Trees](https://link.springer.com/article/10.1007%2Fs10994-006-6226-1)
