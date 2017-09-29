@@ -1,5 +1,11 @@
 # Contents
 
+**[[Metrics]]**
+* Sensitivity
+* Specificity
+* Precision
+* Recall
+
 **[[Regression]]**
 * **Linear Methods**
   * [[Linear Regression]]
