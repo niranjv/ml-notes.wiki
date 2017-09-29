@@ -11,9 +11,15 @@ Measure of the probability that the estimate is 0 given all samples whose true c
 Measure of the probability that a sample is true positive given that the classifier has said it is positive, how many sample predicted by the classified as positive as actually positive
 
 # ROC curve
-X-axis = `False Positive Rate` (= 1 - `Specificity`)
-Y-axis = `True Positive Rate`
+* X-axis = `False Positive Rate` (= 1 - `Specificity`)
+* Y-axis = `True Positive Rate`
+
+# Precision-Recall curve
+* X-axis = `Precision`
+* Y-axis = `Recall`
+
+Use when +ve samples are very small compared to negative samples (highly imbalanced classes in samples)
 
 # References
 * [Quora: Difference between ROC curve and precision-recall curve](https://www.quora.com/What-is-the-difference-between-a-ROC-curve-and-a-precision-recall-curve-When-should-I-use-each)
-* [Wikipedia: ROC curves[(https://en.wikipedia.org/wiki/Receiver_operating_characteristic)
+* [Wikipedia: ROC curves](https://en.wikipedia.org/wiki/Receiver_operating_characteristic)
